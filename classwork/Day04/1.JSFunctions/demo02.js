@@ -4,11 +4,11 @@ function add(n1 = 0, n2 = 0, n3 = 0, n4 = 0) {
 }
 
 add() // 0
-add(10) // 10
-add(10, 20) // 30
-add(10, 20, 30) //60
-add(10, 20, 30, 40) //100
-add(10, 20, 30, 40, 50) // 100
+add(5) // 5
+add(5, 15) // 20
+add(5, 15, 25) //45
+add(5, 15, 25, 35) //80
+add(5, 15, 25, 35, 45) // 80
 
 // if the argumets are not passed while calling the function the deafult value
 // will be considered

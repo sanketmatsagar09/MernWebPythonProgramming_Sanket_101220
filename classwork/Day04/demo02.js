@@ -1,15 +1,15 @@
 const p1 = {
   // properties(key:value)
-  name: "anil",
-  age: 32,
-  mobile: "9876543210",
+  name: "rohan",
+  age: 25,
+  mobile: "9000000003",
 }
 console.log(p1)
 
 const p2 = {
-  name: "mukesh",
-  age: 34,
-  city: "pune",
+  name: "neha",
+  age: 22,
+  city: "nashik",
 }
-p2.mobile = "9876543210"
+p2.mobile = "9000000004"
 console.log(p2)

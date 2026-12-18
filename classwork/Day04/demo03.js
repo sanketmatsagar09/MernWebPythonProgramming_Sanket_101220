@@ -7,13 +7,13 @@ function Person(name = "", age = 0) {
 const p1 = new Person()
 console.log(p1)
 
-const p2 = new Person("anil", 32)
+const p2 = new Person("akash", 21)
 console.log(p2)
 
-const p3 = new Person("mukesh", 34)
-p3.mobile = "9876543210"
+const p3 = new Person("pooja", 23)
+p3.mobile = "9000000005"
 console.log(p3)
 
-const p4 = new Person("Ramesh", 36)
-p4.city = "pune"
+const p4 = new Person("aditya", 24)
+p4.city = "kolhapur"
 console.log(p4)

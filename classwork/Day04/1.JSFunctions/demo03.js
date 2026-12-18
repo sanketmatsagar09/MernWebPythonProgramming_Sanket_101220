@@ -5,5 +5,5 @@ function add(n1, n2) {
 // Function alias
 let myadd = add
 
-add(10, 20)
-myadd(11, 22)
+add(7, 8)
+myadd(100, 200)

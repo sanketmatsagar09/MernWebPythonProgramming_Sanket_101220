@@ -21,7 +21,7 @@ function arithmeticExecuter(fn, n1, n2) {
 
 // Callback Functions -> The functions that are passed as n aregument to the
 // higher order function are called as callback functions
-arithmeticExecuter(add, 20, 10)
-arithmeticExecuter(sub, 20, 10)
-arithmeticExecuter(mul, 20, 10)
-arithmeticExecuter(div, 20, 10)
+arithmeticExecuter(add, 36, 6)
+arithmeticExecuter(sub, 36, 6)
+arithmeticExecuter(mul, 36, 6)
+arithmeticExecuter(div, 36, 6)

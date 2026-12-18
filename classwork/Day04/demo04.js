@@ -1,10 +1,10 @@
 const arr1 = [] // array in JS
-arr1.push(10)
-arr1.push(20)
-arr1.push(30)
-arr1.push(40)
+arr1.push(5)
+arr1.push(15)
+arr1.push(25)
+arr1.push(35)
 
-arr1[6] = 50
+arr1[5] = 45
 
 console.log(arr1)
 

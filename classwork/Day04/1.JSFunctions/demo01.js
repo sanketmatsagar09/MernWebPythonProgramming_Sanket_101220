@@ -1,9 +1,9 @@
 function f1() {
-  console.log("Inside f1")
+  console.log("Hello from f1")
 }
 
 function f2() {
-  return "sunbeam"
+  return "kolhapur"
 }
 
 const res1 = f1()

@@ -14,14 +14,14 @@ function div(n1, n2) {
   return n1 / n2
 }
 
-const res1 = add(20, 10)
+const res1 = add(50, 5)
 console.log(`Result - ${res1}`)
 
-const res2 = sub(20, 10)
+const res2 = sub(50, 5)
 console.log(`Result - ${res2}`)
 
-const res3 = mul(20, 10)
+const res3 = mul(50, 5)
 console.log(`Result - ${res3}`)
 
-const res4 = div(20, 10)
+const res4 = div(50, 5)
 console.log(`Result - ${res4}`)

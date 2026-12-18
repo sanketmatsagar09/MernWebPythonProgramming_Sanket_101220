@@ -8,15 +8,15 @@ function higherOrderFunction(fn) {
 }
 
 function f1() {
-  console.log("Inside f1")
+  console.log("f1 is called")
 }
 
 function f2() {
-  console.log("Inside f2")
+  console.log("f2 is called")
 }
 
 function f3() {
-  console.log("Inside f3")
+  console.log("f3 is called")
 }
 
 higherOrderFunction(f1)
