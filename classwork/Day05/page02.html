@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Demo</title>
+  </head>
+  <body>
+    <h1 id="myh1">Hello Students</h1>
+    <h2></h2>
+    <button onclick="sayWelcome()">Change Heading</button>
+    <button onclick="toWhere()">Show City</button>
+    <script>
+      function sayWelcome(){
+        console.log('button clicked')
+        // const h1_tag = document.getElementsByTagName("h1")
+        // console.log(h1_tag)
+
+        const h1 = document.getElementById("myh1")
+        h1.innerText = "WELCOME TO SUNBEAM"
+      }
+
+      function toWhere(){
+        const h2_arr = document.getElementsByTagName("h2")
+        h2_arr[0].innerText = "From Kolhapur"
+
+      }
+    </script>
+  </body>
+</html>
