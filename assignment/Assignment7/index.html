@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunbeam Course Management System</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Q1. Heading -->
+    <h1 id="mainHeading">Sunbeam Course Management System</h1>
+
+    <!-- Q1. Navigation bar -->
+    <nav class="navbar">
+      <a href="#">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">Modules</a>
+      <a href="#">Faculty</a>
+      <a href="#">Schedules</a>
+    </nav>
+
+    <div class="container">
+      <!-- Q1. Subheading -->
+      <h2 id="subHeading">Available Courses</h2>
+
+      <!-- Q2. Course table -->
+      <table id="courseTable">
+        <tr>
+          <th>Course ID</th>
+          <th>Course Name</th>
+          <th>Duration</th>
+          <th>Status</th>
+        </tr>
+        <tr class="course">
+          <td>C101</td>
+          <td>PG-DAC</td>
+          <td>6 Months</td>
+          <td class="active">Active</td>
+        </tr>
+        <tr class="course">
+          <td>C102</td>
+          <td>PG-DBDA</td>
+          <td>6 Months</td>
+          <td class="active">Active</td>
+        </tr>
+        <tr class="course">
+          <td>C103</td>
+          <td>PG-DESD</td>
+          <td>6 Months</td>
+          <td class="inactive">Inactive</td>
+        </tr>
+        <tr class="course">
+          <td>C104</td>
+          <td>Python Web Development</td>
+          <td>1 Month</td>
+          <td class="active">Active</td>
+        </tr>
+        <tr class="course">
+          <td>C105</td>
+          <td>IoT</td>
+          <td>1 Month</td>
+          <td class="inactive">Inactive</td>
+        </tr>
+      </table>
+
+      <!-- Q1. Registration link -->
+      <p>
+        <a id="registerLink" href="../Assignment3/register.html">Click here for Course Registration</a>
+      </p>
+    </div>
+
+    <!-- Q1. Footer -->
+    <footer id="footer">Copyright &copy; Sunbeam Infotech</footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
